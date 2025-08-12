@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ศูนย์ช่วยเหลือ - Boo Kitchen</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        h3 {
+            color: #764ba2;
+            margin: 20px 0 10px 0;
+            font-size: 1.2em;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .faq-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .faq-question {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .contact-card {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .contact-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .contact-title {
+            font-weight: bold;
+            color: #764ba2;
+            margin-bottom: 5px;
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .feature-list li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .video-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #999;
+        }
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💜 ศูนย์ช่วยเหลือ Boo Kitchen</h1>
+        <p class="subtitle">ยินดีต้อนรับสู่ศูนย์ช่วยเหลือ! เราพร้อมช่วยให้คุณใช้งาน Boo Kitchen ได้อย่างเต็มประสิทธิภาพ</p>
+
+        <div class="section">
+            <h2>🚀 เริ่มต้นใช้งาน</h2>
+            <div class="faq-item">
+                <div class="faq-question">ขั้นตอนแรกในการใช้งาน Boo Kitchen</div>
+                <ol>
+                    <li>ดาวน์โหลดแอปจาก App Store</li>
+                    <li>เปิดแอปและเลือกภาษาที่ต้องการ</li>
+                    <li>เพิ่มวัตถุดิบที่คุณใช้ประจำ</li>
+                    <li>สร้างสูตรอาหารของคุณ</li>
+                    <li>เริ่มบันทึกยอดขายและดูกำไรได้ทันที!</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>❓ คำถามที่พบบ่อย (FAQ)</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">Q: แอปนี้เหมาะกับใคร?</div>
+                <p>A: เหมาะสำหรับเจ้าของคลาวด์คิทเช่น, ร้านอาหารเดลิเวอรี่, ร้านเบเกอรี่โฮมเมด, ผู้ขายอาหารผ่าน GrabFood, LINE MAN, ShopeeFood หรือใครก็ตามที่ต้องการจัดการต้นทุนอาหาร</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: ข้อมูลของฉันปลอดภัยไหม?</div>
+                <p>A: ปลอดภัย 100%! ข้อมูลถูกเก็บในอุปกรณ์ของคุณและซิงค์ผ่าน iCloud ที่มีการเข้ารหัส เราไม่เก็บข้อมูลบนเซิร์ฟเวอร์ของเราเอง</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: สามารถใช้ได้กี่อุปกรณ์?</div>
+                <p>A: ใช้ได้ไม่จำกัดอุปกรณ์! เพียงเข้าสู่ระบบด้วย Apple ID เดียวกัน ข้อมูลจะซิงค์อัตโนมัติผ่าน iCloud</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: มีค่าใช้จ่ายไหม?</div>
+                <p>A: แอป Boo Kitchen ให้บริการฟรี! ไม่มีค่าใช้จ่ายซ่อนเร้นหรือค่าสมาชิครายเดือน</p>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Q: วิธีคำนวณต้นทุนทำอย่างไร?</div>
+                <p>A: แอปจะคำนวณอัตโนมัติจากราคาวัตถุดิบและปริมาณที่ใช้ในสูตร คุณจะเห็นต้นทุนต่อหน่วยและกำไรทันทีเมื่อตั้งราคาขาย</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📱 คุณสมบัติหลัก</h2>
+            <ul class="feature-list">
+                <li>จัดการวัตถุดิบและติดตามสต็อก</li>
+                <li>สร้างและจัดเก็บสูตรอาหารไม่จำกัด</li>
+                <li>คำนวณต้นทุนแบบเรียลไทม์</li>
+                <li>บันทึกยอดขายรายวัน</li>
+                <li>ดูรายงานกำไรขาดทุน</li>
+                <li>วิเคราะห์เมนูขายดี</li>
+                <li>แดชบอร์ดแสดงผลแบบเรียลไทม์</li>
+                <li>ซิงค์ข้อมูลผ่าน iCloud</li>
+                <li>รองรับภาษาไทย 100%</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🎓 วิดีโอสอนใช้งาน</h2>
+            <div class="video-section">
+                <p>🎬 กำลังจะมาเร็วๆ นี้!</p>
+                <p>เรากำลังจัดทำวิดีโอสอนใช้งานแบบละเอียด ติดตามได้ที่:</p>
+                <a href="#" class="button">YouTube Channel</a>
+                <a href="#" class="button">TikTok @bookitchen</a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💡 เคล็ดลับการใช้งาน</h2>
+            <div class="faq-item">
+                <h3>1. ตั้งราคาวัตถุดิบให้ละเอียด</h3>
+                <p>ใส่ราคาต่อหน่วยที่ถูกต้อง (เช่น บาท/กก., บาท/ลิตร) เพื่อให้การคำนวณต้นทุนแม่นยำ</p>
+            </div>
+            <div class="faq-item">
+                <h3>2. อัพเดทสต็อคสม่ำเสมอ</h3>
+                <p>บันทึกการซื้อวัตถุดิบใหม่และการใช้งานเพื่อติดตามสต็อคได้แม่นยำ</p>
+            </div>
+            <div class="faq-item">
+                <h3>3. ใช้รูปภาพกับเมนู</h3>
+                <p>เพิ่มรูปภาพให้กับเมนูอาหารเพื่อจัดการได้ง่ายขึ้น</p>
+            </div>
+            <div class="faq-item">
+                <h3>4. ดูแดชบอร์ดทุกวัน</h3>
+                <p>ติดตามยอดขายและกำไรทุกวันเพื่อปรับกลยุทธ์ธุรกิจ</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📞 ติดต่อเรา</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-title">อีเมล</div>
+                    <p>support@bookitchen.app</p>
+                    <p style="font-size: 0.9em;">ตอบภายใน 24 ชั่วโมง</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <div class="contact-title">LINE Official</div>
+                    <p>@bookitchen</p>
+                    <p style="font-size: 0.9em;">แชทสดเวลา 9:00-18:00</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📘</div>
+                    <div class="contact-title">Facebook</div>
+                    <p>Boo Kitchen Thailand</p>
+                    <p style="font-size: 0.9em;">ติดตามข่าวสารและเคล็ดลับ</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🐛 รายงานปัญหา</h2>
+            <div class="faq-item">
+                <p>หากพบปัญหาในการใช้งาน กรุณาส่งข้อมูลต่อไปนี้มาที่ support@bookitchen.app:</p>
+                <ul>
+                    <li>รุ่นของ iPhone/iPad ที่ใช้</li>
+                    <li>เวอร์ชันของ iOS</li>
+                    <li>อธิบายปัญหาที่พบ</li>
+                    <li>ขั้นตอนที่ทำให้เกิดปัญหา</li>
+                    <li>ภาพหน้าจอ (ถ้ามี)</li>
+                </ul>
+                <p>ทีมงานจะรีบดำเนินการแก้ไขโดยเร็วที่สุด!</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔄 อัพเดทล่าสุด</h2>
+            <div class="faq-item">
+                <h3>เวอร์ชัน 1.0.0 (สิงหาคม 2025)</h3>
+                <ul>
+                    <li>เปิดตัวแอป Boo Kitchen</li>
+                    <li>รองรับภาษาไทย 100%</li>
+                    <li>แดชบอร์ดดีไซน์ใหม่</li>
+                    <li>ระบบซิงค์ผ่าน iCloud</li>
+                    <li>คำนวณต้นทุนแบบเรียลไทม์</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 Boo Kitchen - ทำธุรกิจอาหารให้ง่ายขึ้น</p>
+            <p><a href="privacy-policy.html">นโยบายความเป็นส่วนตัว</a> | <a href="index.html">หน้าแรก</a></p>
+        </div>
+    </div>
+</body>
+</html>

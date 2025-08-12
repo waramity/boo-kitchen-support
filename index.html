@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boo Kitchen - แอปจัดการต้นทุนสำหรับคลาวด์คิทเช่น</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+        .logo {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .card h2 {
+            color: #764ba2;
+            margin-bottom: 15px;
+        }
+        .card p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: transform 0.3s;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+        }
+        .features {
+            background: white;
+            padding: 60px 20px;
+            margin-top: 40px;
+        }
+        .features h2 {
+            text-align: center;
+            color: #764ba2;
+            font-size: 2em;
+            margin-bottom: 40px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .feature-item {
+            text-align: center;
+        }
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        .feature-title {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        .footer {
+            background: rgba(0,0,0,0.1);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .footer-links {
+            margin-bottom: 20px;
+        }
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 1.1em;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        .download-section {
+            text-align: center;
+            padding: 40px;
+            background: white;
+        }
+        .app-store-badge {
+            width: 200px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <div class="logo">🍳</div>
+            <h1>Boo Kitchen</h1>
+            <p class="tagline">แอปจัดการต้นทุนอาหารสำหรับคลาวด์คิทเช่น</p>
+            <p class="tagline">คำนวณต้นทุน • ติดตามกำไร • เติบโตไปด้วยกัน</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h2>คำนวณต้นทุนแม่นยำ</h2>
+                <p>รู้ต้นทุนที่แท้จริงของทุกเมนู คำนวณกำไรขาดทุนแบบเรียลไทม์ ตั้งราคาขายได้อย่างมั่นใจ</p>
+                <a href="#features" class="button">ดูคุณสมบัติ</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h2>ใช้งานง่าย ภาษาไทย 100%</h2>
+                <p>ออกแบบสำหรับคนไทย ไม่ต้องมีความรู้บัญชี ใช้งานได้ทันที ซิงค์ข้อมูลอัตโนมัติ</p>
+                <a href="support.html" class="button">ศูนย์ช่วยเหลือ</a>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h2>ข้อมูลปลอดภัย</h2>
+                <p>เก็บข้อมูลในอุปกรณ์ของคุณ ซิงค์ผ่าน iCloud ที่เข้ารหัส ไม่มีการเก็บข้อมูลบนเซิร์ฟเวอร์</p>
+                <a href="privacy-policy.html" class="button">นโยบายความเป็นส่วนตัว</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="features" id="features">
+        <h2>✨ คุณสมบัติที่โดดเด่น</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="feature-icon">🥘</div>
+                <div class="feature-title">จัดการสูตรอาหาร</div>
+                <p>เก็บสูตรลับ คำนวณต้นทุนอัตโนมัติ</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">📦</div>
+                <div class="feature-title">ติดตามวัตถุดิบ</div>
+                <p>จัดการสต็อค ไม่พลาดการสั่งซื้อ</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">💰</div>
+                <div class="feature-title">วิเคราะห์ยอดขาย</div>
+                <p>ดูเมนูขายดี ติดตามกำไรรายวัน</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">📈</div>
+                <div class="feature-title">แดชบอร์ดอัจฉริยะ</div>
+                <p>ดูภาพรวมธุรกิจแบบเรียลไทม์</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">☁️</div>
+                <div class="feature-title">ซิงค์ข้อมูล</div>
+                <p>ใช้ได้ทุกอุปกรณ์ผ่าน iCloud</p>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">🎯</div>
+                <div class="feature-title">เหมาะกับทุกธุรกิจ</div>
+                <p>คลาวด์คิทเช่น เบเกอรี่ คาเฟ่</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="download-section">
+        <h2 style="color: #764ba2; margin-bottom: 20px;">📲 ดาวน์โหลดฟรีวันนี้!</h2>
+        <p style="color: #666; margin-bottom: 30px;">เริ่มต้นจัดการธุรกิจอาหารอย่างมืออาชีพ</p>
+        <a href="https://apps.apple.com/th/app/boo-kitchen" class="button" style="font-size: 1.2em; padding: 15px 40px;">
+            ดาวน์โหลดจาก App Store
+        </a>
+        <p style="margin-top: 20px; color: #999;">รองรับ iOS 15.0 ขึ้นไป • iPhone และ iPad</p>
+    </div>
+
+    <div class="footer">
+        <div class="footer-links">
+            <a href="index.html">หน้าแรก</a>
+            <a href="support.html">ศูนย์ช่วยเหลือ</a>
+            <a href="privacy-policy.html">นโยบายความเป็นส่วนตัว</a>
+        </div>
+        <p>© 2025 Boo Kitchen - ทำธุรกิจอาหารให้ง่ายขึ้น</p>
+        <p style="margin-top: 10px; opacity: 0.8;">Made with 💜 for Thai Food Entrepreneurs</p>
+    </div>
+</body>
+</html>
